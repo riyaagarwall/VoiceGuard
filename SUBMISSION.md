@@ -1,7 +1,7 @@
 # Submission Header: Problem 4 – AI Voice Agent Safety & Invariant Verification
 
 **Candidate Name:** Riya Agarwal
-**Institution & Roll Identifier:** VIT Bhopal University – 23BCE11499
+**Institution & Roll Identifier:** 23BCE11499
 **GitHub Repository Link:** https://github.com/riyaagarwall/VoiceGuard
 **Target Commit Hash:** a87e7228250bf9c54ea038a1678d63133c945253
 
