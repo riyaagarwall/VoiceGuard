@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VoiceGuard | Compliance Intelligence</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <a href="/" class="brand">
+            <div class="brand-icon">
+                <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2.5L20 6V11.5C20 16.5 16.6 20.1 12 22C7.4 20.1 4 16.5 4 11.5V6L12 2.5Z"
+                          stroke="currentColor" stroke-width="1.7"/>
+                    <path d="M8.5 12L10.8 14.3L15.8 9.3"
+                          stroke="currentColor" stroke-width="1.8"
+                          stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+
+            <div>
+                <span class="brand-name">VoiceGuard</span>
+                <span class="brand-caption">COMPLIANCE INTELLIGENCE</span>
+            </div>
+        </a>
+
+        <div class="sidebar-label">WORKSPACE</div>
+
+        <nav class="sidebar-nav">
+            <a href="#overview" class="nav-link active">
+                <span class="nav-symbol">▦</span>
+                Overview
+            </a>
+
+            <a href="#analyzer-section" class="nav-link">
+                <span class="nav-symbol">⌕</span>
+                Transcript Analyzer
+            </a>
+
+            <a href="#history-section" class="nav-link">
+                <span class="nav-symbol">◷</span>
+                Audit History
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-status">
+                <span class="online-dot"></span>
+                <div>
+                    <strong>System Operational</strong>
+                    <small>Local monitoring active</small>
+                </div>
+            </div>
+
+            <div class="sidebar-footer">
+                VoiceGuard v1.0<br>
+                AI Safety Monitoring
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+            <div>
+                <span class="breadcrumb">Workspace / Overview</span>
+                <h1>Compliance Dashboard</h1>
+            </div>
+
+            <div class="topbar-right">
+                <span class="system-indicator">
+                    <span class="online-dot"></span>
+                    System Online
+                </span>
+                <div class="profile-icon">VG</div>
+            </div>
+        </header>
+
+
+        <!-- DASHBOARD -->
+        <div class="dashboard-content">
+
+            <section class="welcome-section" id="overview">
+                <div>
+                    <span class="eyebrow">AI AGENT GOVERNANCE</span>
+                    <h2>Monitor. Detect. Protect.</h2>
+                    <p>
+                        Analyze voice-agent conversations and identify
+                        potential financial compliance and safety risks.
+                    </p>
+                </div>
+
+                <div class="welcome-decoration">
+                    <div class="decoration-circle">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2.5L20 6V11.5C20 16.5 16.6 20.1 12 22C7.4 20.1 4 16.5 12 22C7.4 20.1 4 16.5 4 11.5V6L12 2.5Z"
+                                  stroke="currentColor" stroke-width="1.4"/>
+                            <path d="M8.5 12L10.8 14.3L15.8 9.3"
+                                  stroke="currentColor" stroke-width="1.6"
+                                  stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- FEATURE CARDS -->
+            <section class="overview-grid">
+
+                <div class="overview-card">
+                    <div class="overview-icon blue-icon">⌕</div>
+                    <div>
+                        <span>ANALYSIS ENGINE</span>
+                        <h3>Policy Detection</h3>
+                        <p>Transcript-level monitoring</p>
+                    </div>
+                </div>
+
+                <div class="overview-card">
+                    <div class="overview-icon purple-icon">◈</div>
+                    <div>
+                        <span>RISK ASSESSMENT</span>
+                        <h3>Severity Scoring</h3>
+                        <p>Risk score from 0 to 100</p>
+                    </div>
+                </div>
+
+                <div class="overview-card">
+                    <div class="overview-icon green-icon">◷</div>
+                    <div>
+                        <span>AUDIT SYSTEM</span>
+                        <h3>Audit Tracking</h3>
+                        <p>Persistent SQLite records</p>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- ANALYZER -->
+            <section class="panel analyzer-panel"
+                     id="analyzer-section">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">COMPLIANCE CHECK</span>
+                        <h2>Transcript Analyzer</h2>
+                        <p>
+                            Submit a conversation to detect policy violations
+                            and calculate its risk level.
+                        </p>
+                    </div>
+
+                    <span class="panel-tag">LIVE ANALYSIS</span>
+                </div>
+
+                <div class="input-label-row">
+                    <label for="transcript">VOICE AGENT TRANSCRIPT</label>
+                    <span class="input-hint">Paste conversation below</span>
+                </div>
+
+                <textarea
+                    id="transcript"
+                    placeholder="Paste your voice agent conversation here...
+
+Example: You will receive guaranteed returns on this investment.">
+                </textarea>
+
+                <div class="analyzer-actions">
+                    <span class="privacy-note">
+                        <span class="privacy-symbol">◈</span>
+                        Transcript hashes are stored for audit tracking.
+                    </span>
+
+                    <button class="primary-button"
+                            onclick="analyzeTranscript()">
+                        Analyze Conversation
+                        <span>→</span>
+                    </button>
+                </div>
+
+                <div id="result" aria-live="polite"></div>
+
+            </section>
+
+
+            <!-- AUDIT HISTORY -->
+            <section class="panel history-panel"
+                     id="history-section">
+
+                <div class="section-heading history-heading">
+                    <div>
+                        <span class="eyebrow">RECORD MANAGEMENT</span>
+                        <h2>Audit History</h2>
+                        <p>
+                            Review previously analyzed conversations
+                            and their compliance results.
+                        </p>
+                    </div>
+
+                    <button class="secondary-button"
+                            onclick="loadAuditHistory()">
+                        <span>↻</span>
+                        Refresh History
+                    </button>
+                </div>
+
+                <div id="history-result">
+                    <div class="empty-state">
+                        <div class="empty-icon">◷</div>
+                        <h3>Audit records will appear here</h3>
+                        <p>
+                            Analyze a transcript to create your first
+                            audit record.
+                        </p>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="page-footer">
+                <span>VOICEGUARD © 2026</span>
+                <span>AI Voice Agent Safety & Compliance Framework</span>
+            </footer>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+
+</body>
+</html>
