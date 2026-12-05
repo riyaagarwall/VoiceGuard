@@ -3,7 +3,7 @@
 **Candidate Name:** Riya Agarwal
 **Institution & Roll Identifier:** VIT Bhopal University – 23BCE11499
 **GitHub Repository Link:** https://github.com/riyaagarwall/VoiceGuard
-**Target Commit Hash:** PENDING FINAL GITHUB COMMIT
+**Target Commit Hash:** 658187035b311a29429b06555330aa1ff65eb247
 
 ## 1. Problem Definition
 
